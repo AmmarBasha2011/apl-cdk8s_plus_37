@@ -1,0 +1,20 @@
+{
+  "name": "cdk8s_plus_37",
+  "package": "cdk8s-plus-37",
+  "version": "1.0.0",
+  "title": "مكتبة cdk8s_plus_37 للغة APL",
+  "description": "مكتبة cdk8s_plus_37 للغة APL. كلمات عربية للغة APL تلف حزمة cdk8s_plus_37.",
+  "entry": "cdk8s_plus_37_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "cdk8s-plus-37"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "cdk8s_plus_37"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-cdk8s_plus_37"
+}

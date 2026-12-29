@@ -1,3 +1,5 @@
+Last updated: 2026-12-17
+
 # مكتبة cdk8s_plus_37 للغة APL
 
 مكتبة cdk8s_plus_37 للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `cdk8s_plus_37`.
